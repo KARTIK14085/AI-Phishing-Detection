@@ -27,3 +27,5 @@ prediction=model.predict(X_test)
 
 accuracy=accuracy_score(y_test,prediction)
 print("Model Accuracy:", accuracy * 100)
+
+joblib.dump(model, "phishing_model.pkl")
